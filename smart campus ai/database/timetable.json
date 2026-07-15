@@ -1,0 +1,36 @@
+{
+  "timetable": {
+    "Monday": [
+      { "subject": "Mathematics", "time": "09:00 AM - 10:00 AM", "classroom": "LH-101", "faculty": "Dr. R. Ramanujan" },
+      { "subject": "Python Programming", "time": "10:15 AM - 11:15 AM", "classroom": "Lab-2", "faculty": "Prof. Guido van Rossum" },
+      { "subject": "DBMS", "time": "11:30 AM - 12:30 PM", "classroom": "LH-103", "faculty": "Dr. E. F. Codd" },
+      { "subject": "Computer Networks", "time": "01:30 PM - 02:30 PM", "classroom": "LH-105", "faculty": "Prof. Tanenbaum" }
+    ],
+    "Tuesday": [
+      { "subject": "DBMS", "time": "09:00 AM - 10:00 AM", "classroom": "LH-103", "faculty": "Dr. E. F. Codd" },
+      { "subject": "Machine Learning", "time": "10:15 AM - 11:15 AM", "classroom": "LH-202", "faculty": "Dr. Andrew Ng" },
+      { "subject": "Mathematics", "time": "11:30 AM - 12:30 PM", "classroom": "LH-101", "faculty": "Dr. R. Ramanujan" },
+      { "subject": "Python Programming", "time": "01:30 PM - 02:30 PM", "classroom": "Lab-2", "faculty": "Prof. Guido van Rossum" }
+    ],
+    "Wednesday": [
+      { "subject": "Computer Networks", "time": "09:00 AM - 10:00 AM", "classroom": "LH-105", "faculty": "Prof. Tanenbaum" },
+      { "subject": "DBMS", "time": "10:15 AM - 11:15 AM", "classroom": "LH-103", "faculty": "Dr. E. F. Codd" },
+      { "subject": "Machine Learning", "time": "11:30 AM - 12:30 PM", "classroom": "LH-202", "faculty": "Dr. Andrew Ng" },
+      { "subject": "Mathematics", "time": "01:30 PM - 02:30 PM", "classroom": "LH-101", "faculty": "Dr. R. Ramanujan" }
+    ],
+    "Thursday": [
+      { "subject": "Python Programming", "time": "09:00 AM - 10:00 AM", "classroom": "Lab-2", "faculty": "Prof. Guido van Rossum" },
+      { "subject": "Computer Networks", "time": "10:15 AM - 11:15 AM", "classroom": "LH-105", "faculty": "Prof. Tanenbaum" },
+      { "subject": "DBMS", "time": "11:30 AM - 12:30 PM", "classroom": "LH-103", "faculty": "Dr. E. F. Codd" },
+      { "subject": "Machine Learning", "time": "01:30 PM - 02:30 PM", "classroom": "LH-202", "faculty": "Dr. Andrew Ng" }
+    ],
+    "Friday": [
+      { "subject": "Machine Learning", "time": "09:00 AM - 10:00 AM", "classroom": "LH-202", "faculty": "Dr. Andrew Ng" },
+      { "subject": "Mathematics", "time": "10:15 AM - 11:15 AM", "classroom": "LH-101", "faculty": "Dr. R. Ramanujan" },
+      { "subject": "Python Programming", "time": "11:30 AM - 12:30 PM", "classroom": "Lab-2", "faculty": "Prof. Guido van Rossum" },
+      { "subject": "Computer Networks", "time": "01:30 PM - 02:30 PM", "classroom": "LH-105", "faculty": "Prof. Tanenbaum" }
+    ],
+    "Saturday": [],
+    "Sunday": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "events": [
+    {
+      "id": "event_1",
+      "title": "Smart Campus Hackathon 2026",
+      "date": "2026-08-12",
+      "time": "09:00 AM",
+      "venue": "Main Seminar Hall",
+      "description": "A 24-hour coding marathon to build smart campus utilities. Prizes up to $1000!",
+      "registrations": ["student@campus.edu"]
+    },
+    {
+      "id": "event_2",
+      "title": "Annual Sports Meet",
+      "date": "2026-09-05",
+      "time": "08:00 AM",
+      "venue": "College Ground",
+      "description": "Showcase your athletic skills in track, football, basketball, and more.",
+      "registrations": []
+    },
+    {
+      "id": "event_3",
+      "title": "TechTalk: Generative AI in Production",
+      "date": "2026-07-28",
+      "time": "02:00 PM",
+      "venue": "Auditorium 2",
+      "description": "Industry experts discuss deployment strategies for Large Language Models.",
+      "registrations": ["student@campus.edu"]
+    }
+  ]
+}

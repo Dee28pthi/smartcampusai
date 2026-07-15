@@ -1,0 +1,58 @@
+{
+  "attendance": [
+    {
+      "student_id": "23CS101",
+      "subjects": {
+        "Mathematics": 90,
+        "Python Programming": 85,
+        "DBMS": 88,
+        "Computer Networks": 72,
+        "Machine Learning": 68
+      },
+      "monthly_history": {
+        "January": 88,
+        "February": 92,
+        "March": 85,
+        "April": 79,
+        "May": 73,
+        "June": 81
+      }
+    },
+    {
+      "student_id": "23X31A6710",
+      "subjects": {
+        "Mathematics": 82,
+        "Python Programming": 88,
+        "DBMS": 76,
+        "Computer Networks": 68,
+        "Machine Learning": 74
+      },
+      "monthly_history": {
+        "January": 80,
+        "February": 85,
+        "March": 79,
+        "April": 74,
+        "May": 70,
+        "June": 78
+      }
+    },
+    {
+      "student_id": "23X31A6718",
+      "subjects": {
+        "Mathematics": 82,
+        "Python Programming": 88,
+        "DBMS": 76,
+        "Computer Networks": 68,
+        "Machine Learning": 74
+      },
+      "monthly_history": {
+        "January": 80,
+        "February": 85,
+        "March": 79,
+        "April": 74,
+        "May": 70,
+        "June": 78
+      }
+    }
+  ]
+}

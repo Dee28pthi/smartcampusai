@@ -1,0 +1,62 @@
+{
+  "campus_name": "Smart Campus Institute of Technology",
+  "established": 2005,
+  "location": "Innovation Valley, Tech City",
+  "contact": {
+    "email": "info@smartcampus.edu",
+    "phone": "+1-555-0199",
+    "emergency": "+1-555-0111"
+  },
+  "timings": {
+    "college_hours": "09:00 AM - 04:30 PM (Monday to Friday)",
+    "library": {
+      "weekdays": "08:00 AM - 10:00 PM",
+      "weekends": "09:00 AM - 05:00 PM"
+    },
+    "canteen": "08:00 AM - 07:00 PM",
+    "sports_complex": "06:00 AM - 09:00 PM"
+  },
+  "departments": [
+    {
+      "name": "Computer Science & Engineering",
+      "code": "CSE",
+      "hod": "Dr. Alan Turing",
+      "office": "Room 302, Block A",
+      "email": "hod.cse@smartcampus.edu"
+    },
+    {
+      "name": "Electronics & Communication",
+      "code": "ECE",
+      "hod": "Dr. Heinrich Hertz",
+      "office": "Room 205, Block B",
+      "email": "hod.ece@smartcampus.edu"
+    },
+    {
+      "name": "Mechanical Engineering",
+      "code": "ME",
+      "hod": "Dr. James Watt",
+      "office": "Room 104, Block C",
+      "email": "hod.me@smartcampus.edu"
+    }
+  ],
+  "hostel": {
+    "warden": "Prof. Charles Babbage",
+    "rules": [
+      "Curfew time is 09:30 PM.",
+      "Guests are not allowed in rooms after 08:00 PM.",
+      "Strict silence hours from 10:00 PM to 06:00 AM."
+    ]
+  },
+  "grading_system": {
+    "A+": "90 - 100 (Outstanding)",
+    "A": "80 - 89 (Excellent)",
+    "B": "70 - 79 (Good)",
+    "C": "60 - 69 (Average)",
+    "D": "50 - 59 (Pass)",
+    "F": "Below 50 (Fail)"
+  },
+  "attendance_policy": {
+    "minimum_percentage": 75,
+    "consequence": "Students with attendance below 75% in any subject will not be allowed to sit for the End Semester Examination."
+  }
+}

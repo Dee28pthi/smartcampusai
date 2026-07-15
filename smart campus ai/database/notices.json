@@ -1,0 +1,36 @@
+{
+  "notices": [
+    {
+      "id": 1,
+      "title": "End Semester Exam Schedule Out",
+      "date": "2026-07-10",
+      "category": "Academic",
+      "content": "The timetable for the End Semester Examinations scheduled for next month has been uploaded to the university portal. Please check your student dashboard for details.",
+      "priority": "High"
+    },
+    {
+      "id": 2,
+      "title": "Google Placement Drive Registration",
+      "date": "2026-07-12",
+      "category": "Placement",
+      "content": "Google will be hosting a campus placement drive for final year CSE/IT students. Register by July 20th to participate. Check placement portal for criteria.",
+      "priority": "High"
+    },
+    {
+      "id": 3,
+      "title": "Independence Day Celebration",
+      "date": "2026-07-14",
+      "category": "Events",
+      "content": "All students are cordially invited to celebrate Independence Day at the Central Lawn on August 15th, 2026. Flag hoisting ceremony starts at 8:30 AM.",
+      "priority": "Medium"
+    },
+    {
+      "id": 4,
+      "title": "Library Timing Extended",
+      "date": "2026-07-08",
+      "category": "General",
+      "content": "To help students prepare for upcoming exams, the campus library will remain open until 10:00 PM starting from next Monday.",
+      "priority": "Low"
+    }
+  ]
+}

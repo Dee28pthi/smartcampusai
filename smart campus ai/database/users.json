@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "student_id": "23CS101",
+      "department": "Computer Science",
+      "year": "3",
+      "email": "student@campus.edu",
+      "mobile": "9876543210",
+      "password": "$2b$12$K.Fp1YfC01tH/uU.3z/e8O2N0W2p0214a1e9H0V4Q6uB061rK6pPe"
+    },
+    {
+      "id": 2,
+      "name": "rahul",
+      "student_id": "23X31A6710",
+      "department": "Computer Science",
+      "year": "1",
+      "email": "rahula@gmail.com",
+      "mobile": "8765442312",
+      "password": "$2b$12$ZdPxAEI/cGTPU5xihxE.I.4c.QSRfS/RU3gLTI0941R95OAGcXKu2"
+    },
+    {
+      "id": 3,
+      "name": "deepthi",
+      "student_id": "23X31A6718",
+      "department": "Computer Science",
+      "year": "4",
+      "email": "deepthi28@gmail.com",
+      "mobile": "7865298764",
+      "password": "$2b$12$WU09dqpJcN8yzgJ0krxNHOTXIAjVmXRrPY94vAp31RI5K89Wk9DPe"
+    }
+  ]
+}

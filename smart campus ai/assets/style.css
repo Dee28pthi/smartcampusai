@@ -1,0 +1,161 @@
+/* Base theme overrides and modern font setup */
+body {
+    font-family: 'Outfit', sans-serif;
+    color: #E2E8F0;
+    background-color: #0F0F1A;
+}
+
+/* Glassmorphism card styling */
+.glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px 0 rgba(108, 92, 231, 0.2);
+    border-color: rgba(108, 92, 231, 0.3);
+}
+
+/* Custom dashboard icon styling */
+.card-icon {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, #6C5CE7, #00CEC9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.card-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin: 0 0 8px 0;
+    letter-spacing: 0.5px;
+}
+
+.card-text {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    color: #00CEC9;
+}
+
+.card-footer {
+    font-size: 0.85rem;
+    color: #A0AEC0;
+    margin-top: 8px;
+    font-weight: 400;
+}
+
+/* Custom header styling */
+.page-header-container {
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+}
+
+.page-title {
+    font-size: 2.25rem !important;
+    font-weight: 700 !important;
+    background: linear-gradient(135deg, #FFFFFF 30%, #A0AEC0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 5px !important;
+    letter-spacing: -0.5px;
+}
+
+.page-subtitle {
+    font-size: 1.05rem;
+    color: #A0AEC0;
+    margin-top: 0px;
+}
+
+.header-accent-bar {
+    height: 4px;
+    width: 60px;
+    background: linear-gradient(90deg, #6C5CE7, #00CEC9);
+    border-radius: 2px;
+    margin-top: 8px;
+}
+
+/* Custom styling for standard Streamlit widgets */
+.stButton>button {
+    background: linear-gradient(135deg, #6C5CE7 0%, #4834DF 100%) !important;
+    color: white !important;
+    font-weight: 600 !important;
+    border: none !important;
+    padding: 10px 24px !important;
+    border-radius: 12px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(108, 92, 231, 0.4) !important;
+}
+
+.stButton>button:hover {
+    transform: scale(1.03) !important;
+    box-shadow: 0 6px 20px rgba(108, 92, 231, 0.6) !important;
+}
+
+.stButton>button:active {
+    transform: scale(0.98) !important;
+}
+
+/* Secondary/Alternative button style override if required */
+div[data-testid="stFormSubmitButton"] button {
+    width: 100%;
+}
+
+/* Custom alerts/warnings override */
+.attendance-warning {
+    background: rgba(254, 211, 48, 0.1);
+    border-left: 5px solid #fed330;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+    color: #fed330;
+}
+
+/* Input fields styling overrides */
+.stTextInput>div>div>input, .stNumberInput>div>div>input, .stSelectbox>div>div>div {
+    background-color: rgba(255, 255, 255, 0.03) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 10px !important;
+    color: white !important;
+}
+
+.stTextInput>div>div>input:focus {
+    border-color: #6C5CE7 !important;
+    box-shadow: 0 0 10px rgba(108, 92, 231, 0.3) !important;
+}
+
+/* Custom Navigation Header styling */
+.nav-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nav-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.nav-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: white;
+    background: linear-gradient(135deg, #FFFFFF, #A0AEC0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
